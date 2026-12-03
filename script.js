@@ -10,13 +10,13 @@ const dots=document.getElementById("progressDots");
 
 const memories=[
  {image:"photo1.jpg",text:"If I could, I'd relive this moment."},
- {image:"photo2.jpg",text:"You make ordinary days feel special."},
+ {image:"photo2.JPG",text:"You make ordinary days feel special."},
  {image:"photo3.jpg",text:"A thousand little reasons to miss you."},
  {image:"photo4.jpg",text:"My favourite place is beside you."},
- {image:"photo5.jpg",text:"Even the smallest moments stay with me."},
+ {image:"photo5.JPG",text:"Even the smallest moments stay with me."},
  {image:"photo6.jpg",text:"Distance can't make you less special."},
  {image:"photo7.jpg",text:"I wish you were here right now."},
- {image:"photo8.jpg",text:"Until I see you again, my Mutu. ♡"}
+ {image:"photo8.JPG",text:"Until I see you again, my Mutu. ♡"}
 ];
 
 let current=0,startX=0,startY=0,dragging=false,animationFrame=null;
