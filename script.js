@@ -38,7 +38,7 @@ function render(){
 }
 
 function next(){
- if(current<7){current++;render();}
+ if(current<4){current++;render();}
  else show("ending");
 }
 
