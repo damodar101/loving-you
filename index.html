@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100910">
+  <title>For Mutu, With Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div><div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <main>
+    <section id="welcome" class="screen active">
+      <div class="top-label"><span></span> A LITTLE NOTE FROM MY HEART <span></span></div>
+      <div class="hero-heart">♡</div>
+      <p class="script-kicker">For my favourite person</p>
+      <h1>Mutu, you<br><em>don't miss me?</em> <span class="cry">😭</span></h1>
+      <p class="intro">I have something tiny to show you.<br>Take a little walk through my heart.</p>
+      <button id="exploreBtn" class="explore-button"><span>Just explore how much I miss you</span><b>♡</b></button>
+      <p class="soft-note">turn your sound on for a little extra love</p>
+      <div class="bottom-sparkle">✦ &nbsp; made with love, just for you &nbsp; ✦</div>
+    </section>
+
+    <section id="memories" class="screen">
+      <div class="top-label"><span></span> OUR LITTLE UNIVERSE <span></span></div>
+      <p class="script-kicker">Every picture holds a feeling</p>
+      <h2>Some moments are<br><em>forever favourites.</em></h2>
+      <p class="subtext">Swipe through these little reminders of us, Mutu.</p>
+      <div class="memory-wrap">
+        <div class="photo-card" id="photoCard">
+          <img id="memoryImage" alt="Our memory">
+          <div class="photo-overlay"></div>
+          <div class="photo-index" id="photoNumber">01 <i>/</i> 08</div>
+          <div class="photo-words" id="photoCaption"></div>
+          <div class="swipe-stamp" id="swipeStamp"></div>
+        </div>
+      </div>
+      <div class="dots" id="progressDots"></div>
+      <p class="swipe-help">← SWIPE LEFT OR RIGHT →</p>
+      <div class="music-bar"><span class="equalizer"><i></i><i></i><i></i><i></i></span><span>our song, playing for you</span><button id="musicToggle">PAUSE</button></div>
+    </section>
+
+    <section id="ending" class="screen">
+      <div class="end-flower">✿</div>
+      <p class="top-label centered">A FEW WORDS I WISH I COULD WHISPER</p>
+      <p class="script-kicker">If I could be beside you right now...</p>
+      <h2>I'd tell you<br><em>how much you matter.</em></h2>
+      <article class="letter">
+        <p>I miss you in the quiet little moments — when something funny happens and you're the first person I want to tell, or when I wish I could just sit beside you and do nothing at all.</p>
+        <p>I know you've probably seen different kinds of men and experienced different types of relationships around you. Some people don't know how to maintain a relationship or respect a girl's feelings.</p>
+        <p>But I want you to know that I understand you, listen to you, and value every feeling you have. I'm not that perfect, Mutu, but I want to keep learning how to love you better. I don't want to be just another person in your life. I want to be someone who makes you feel safe, respected, and loved.</p>
+        <p class="signoff">Until I can see you again,<br><span>your person, always. ♡</span></p>
+      </article>
+      <button id="surpriseBtn" class="explore-button final-button"><span>One last surprise</span><b>✧</b></button>
+      <div class="music-bar end-music"><span class="equalizer"><i></i><i></i><i></i><i></i></span><span>keep our song close</span><button id="endingMusicToggle">PAUSE</button></div>
+    </section>
+
+    <section id="surprise" class="screen surprise-screen">
+      <div class="top-label centered">MY LAST SURPRISE FOR YOU</div>
+      <canvas id="particleCanvas"></canvas>
+      <button id="replayBtn" class="replay-button">start again ↺</button>
+    </section>
+  </main>
+  <div id="heartBurst" aria-hidden="true">♡</div>
+  <audio id="song" src="song.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
