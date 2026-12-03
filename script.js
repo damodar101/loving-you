@@ -33,7 +33,7 @@ function render(){
  };
  image.src=m.image;
  caption.textContent=m.text;
- number.innerHTML=`${String(current+1).padStart(2,"0")} <i>/</i> 08`;
+ number.innerHTML=`${String(current+1).padStart(2,"0")} <i>/</i> 05`;
  dots.innerHTML=memories.map((_,i)=>`<span class="dot ${i===current?"active":""}"></span>`).join("");
 }
 
